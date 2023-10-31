@@ -3,7 +3,7 @@ using MuTian.Sky.LogManager.Dtos;
 
 namespace MuTian.Sky.LogManager.Interfaces
 {
-    public interface ILogHelper : IDependencySingleton
+    public interface ILogManager : IDependencySingleton
     {
         Task LogRequestError(HttpLogInfoDto logInfo);
 

@@ -12,7 +12,6 @@
         public string? Url { set; get; }
         public string? RequestParams { set; get; }
         public string? ResponseParams { set; get; }
-
         public string? Message { set; get; }
         public string? StackTrace { set; get; }
 

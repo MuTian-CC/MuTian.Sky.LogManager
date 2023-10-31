@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.7.34024.191
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.LogManager", "MuTian.Sky.LogManager.csproj", "{29964CBC-0D64-4E62-83B7-47279D7257DC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.LogManager", "MuTian.Sky.LogManager\MuTian.Sky.LogManager.csproj", "{919558E8-6296-444E-B62A-FE7B16B27B8C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuTian.Sky.LogManager.Test", "MuTian.Sky.LogManager.Test\MuTian.Sky.LogManager.Test.csproj", "{93549F85-3A8B-44B1-A264-2D16BB42DB5A}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +13,14 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{29964CBC-0D64-4E62-83B7-47279D7257DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{29964CBC-0D64-4E62-83B7-47279D7257DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{29964CBC-0D64-4E62-83B7-47279D7257DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{29964CBC-0D64-4E62-83B7-47279D7257DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{919558E8-6296-444E-B62A-FE7B16B27B8C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{919558E8-6296-444E-B62A-FE7B16B27B8C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{919558E8-6296-444E-B62A-FE7B16B27B8C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{919558E8-6296-444E-B62A-FE7B16B27B8C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93549F85-3A8B-44B1-A264-2D16BB42DB5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93549F85-3A8B-44B1-A264-2D16BB42DB5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93549F85-3A8B-44B1-A264-2D16BB42DB5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93549F85-3A8B-44B1-A264-2D16BB42DB5A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

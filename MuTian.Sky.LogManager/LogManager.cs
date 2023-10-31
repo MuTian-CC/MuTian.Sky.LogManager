@@ -1,15 +1,16 @@
 ﻿using Microsoft.Extensions.Logging;
 using MuTian.Sky.LogManager.Dtos;
 using MuTian.Sky.LogManager.Interfaces;
+using NLog;
 
 namespace MuTian.Sky.LogManager
 {
-    public class LogHelper : ILogHelper
+    public class LogManager : ILogManager
     {
 
-        private readonly ILogger<LogHelper> _logger;
+        private readonly ILogger<LogManager> _logger;
 
-        public LogHelper(ILogger<LogHelper> logger)
+        public LogManager(ILogger<LogManager> logger)
         {
             _logger = logger;
         }
