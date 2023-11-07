@@ -14,6 +14,7 @@ using Microsoft.Extensions.Configuration;
 using MuTian.Sky.LogManager.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog.Events;
+using MuTian.Sky.Core;
 
 namespace MuTian.Sky.LogManager.Test
 {
@@ -39,7 +40,8 @@ namespace MuTian.Sky.LogManager.Test
             builder.Host.ConfigureContainer<ContainerBuilder>(containerBuilder =>
             {
                 containerBuilder.RegisterInstance(configuration).As<IConfiguration>();
-                builder.Services.AddAutomaticInjectionModule(containerBuilder);
+                containerBuilder.RegisterModule<MuTianAutomaticInjectionModule>();
+                containerBuilder.RegisterModule<MuTianLogManagerModule>();
             });
             builder.Logging.AddSysSerilog(configuration);
             var app = builder.Build();
