@@ -1,7 +1,7 @@
 ﻿using Autofac.Extensions.DependencyInjection;
 using Autofac;
 using Microsoft.AspNetCore.Builder;
-using MuTian.Sky.Core.Extensions;
+using MuTian.Sky.Core;
 using MuTian.Sky.LogManager.Dtos;
 using System;
 using System.Collections.Generic;
@@ -14,7 +14,6 @@ using Microsoft.Extensions.Configuration;
 using MuTian.Sky.LogManager.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 using Serilog.Events;
-using MuTian.Sky.Core;
 
 namespace MuTian.Sky.LogManager.Test
 {
